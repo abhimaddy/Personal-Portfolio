@@ -1,0 +1,39 @@
+
+{% block start %}
+<!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-indigo-600">
+                    <span class="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">AM</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="{% url 'home_page' %}" class="nav-link text-gray-700 hover:text-indigo-600 transition duration-300 font-medium">Home</a>
+                    <a href="{% url 'aboutUs_page' %}" class="nav-link text-gray-700 hover:text-indigo-600 transition duration-300 font-medium">About</a>
+                    <a href="{% url 'skills_page' %}" class="nav-link text-gray-700 hover:text-indigo-600 transition duration-300 font-medium">Skills</a>
+                    <a href="{% url 'projects_page' %}" class="nav-link text-gray-700 hover:text-indigo-600 transition duration-300 font-medium">Projects</a>
+                    <a href="{% url 'experience_page' %}" class="nav-link text-gray-700 hover:text-indigo-600 transition duration-300 font-medium">Experience</a>
+                    <a href="{% url 'future_page' %}" class="nav-link text-gray-700 hover:text-indigo-600 transition duration-300 font-medium">Future</a>
+                    <a href="{% url 'contactUs_page' %}" class="nav-link text-gray-700 hover:text-indigo-600 transition duration-300 font-medium">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-indigo-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:text-indigo-600">Home</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 hover:text-indigo-600">About</a>
+                <a href="#skills" class="block px-3 py-2 text-gray-700 hover:text-indigo-600">Skills</a>
+                <a href="#projects" class="block px-3 py-2 text-gray-700 hover:text-indigo-600">Projects</a>
+                <a href="#experience" class="block px-3 py-2 text-gray-700 hover:text-indigo-600">Experience</a>
+                <a href="#future" class="block px-3 py-2 text-gray-700 hover:text-indigo-600">Future</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-indigo-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+{% endblock %}

@@ -1,3 +1,4 @@
+from django.shortcuts import render
 from rest_framework import generics
 from .models import Project
 from .serializers import (
@@ -40,3 +41,10 @@ class ProjectDetailAPIView(generics.RetrieveAPIView):
     serializer_class = ProjectDetailSerializer
     lookup_field = 'slug'
     permission_classes = [AllowAny]
+
+
+
+def projects_page(request):
+    projects = Project.objects.filter(status='completed')
+    tech_stacks = list(Project.objects.filter(status='completed').values_list('tech_stack', flat=True).distinct())
+    return render(request,'projects/projects.html', {'projects': projects, 'tech_stacks': tech_stacks})

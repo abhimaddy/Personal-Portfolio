@@ -35,3 +35,13 @@ class ContactMessage(models.Model):
 
     def __str__(self):
         return self.email
+
+class Certificates(models.Model):
+    name = models.CharField(max_length=100)
+    institution = models.CharField(max_length=150)
+    date_obtained = models.DateField()
+    certificate_type = models.CharField(max_length=100)  # e.g., "Professional Certificate", "Course Completion"
+    certificate_links = models.URLField(blank=True, null=True)
+
+    def __str__(self):
+        return self.name

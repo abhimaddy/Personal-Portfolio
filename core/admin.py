@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Profile, SocialLink, ContactMessage
+from .models import Certificates, Profile, SocialLink, ContactMessage
 
 @admin.register(Profile)
 class ProfileAdmin(admin.ModelAdmin):
@@ -12,3 +12,7 @@ class SocialLinkAdmin(admin.ModelAdmin):
 @admin.register(ContactMessage)
 class ContactMessageAdmin(admin.ModelAdmin):
     list_display = ('email', 'subject', 'created_at')
+
+@admin.register(Certificates)
+class CertificatesAdmin(admin.ModelAdmin):
+    list_display = ('name', 'institution', 'date_obtained', 'certificate_type')

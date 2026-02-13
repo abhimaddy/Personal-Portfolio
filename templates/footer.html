@@ -1,0 +1,63 @@
+<!-- Footer -->
+    <footer class="tech-bg text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl font-bold bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">Abhishek Maddeshiya</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">Computer Science Student passionate about creating innovative solutions through technology.</p>
+                    <div class="flex space-x-4">
+                        <!-- {% for social_link in social_links %}
+                            <a href="{{ social_link.url }}" class="text-gray-400 hover:text-indigo-400 social-glow transition duration-300">
+                                <i class="{{ social_link.icon }} text-xl"></i>
+                            </a>
+                            {% endfor %} -->
+                            <a href="https://github.com/abhimaddy" class="text-gray-400 hover:text-indigo-400 social-glow transition duration-300">
+                                <i class="fab fa-github text-xl"></i>
+                            </a>
+                        <a href="https://www.linkedin.com/in/abhishekmaddeshiya/" class="text-gray-400 hover:text-indigo-400 social-glow transition duration-300">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/mrabhi01x/?hl=en" class="text-gray-400 hover:text-indigo-400 social-glow transition duration-300">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="https://www.facebook.com/abhi.maddeshiya.906" class="text-gray-400 hover:text-indigo-400 social-glow transition duration-300">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="{% url 'home_page' %}" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
+                        <li><a href="{% url 'aboutUs_page' %}" class="text-gray-400 hover:text-white transition duration-300">About</a></li>
+                        <li><a href="{% url 'skills_page' %}" class="text-gray-400 hover:text-white transition duration-300">Skills</a></li>
+                        <li><a href="{% url 'projects_page' %}" class="text-gray-400 hover:text-white transition duration-300">Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><span class="text-gray-400">Web Development</span></li>
+                        <li><span class="text-gray-400">AI Solutions</span></li>
+                        <li><span class="text-gray-400">Content Writing</span></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2">
+                        <li class="text-gray-400">abhishekmaddeshiya7393@gmail.com</li>
+                        <li class="text-gray-400">+91 7393842753</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2025 Abhishek Maddeshiya. All rights reserved. | Designed with ❤️ by {{ profile_data.full_name }}</p>
+            </div>
+        </div>
+    </footer>

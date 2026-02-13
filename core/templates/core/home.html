@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% block start %}
+
+<!-- Hero Section -->
+    <section id="home" class="tech-bg text-white min-h-screen flex items-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-indigo-900/20 to-purple-900/20"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                        Hi, I'm <span class="bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">{{ profile_data.full_name }}</span>
+                    </h1>
+                    <div class="text-xl md:text-2xl mb-8 h-16">
+                        <span class="typing-animation overflow-hidden whitespace-nowrap">{{ profile_data.title }}</span>
+                    </div>
+                    <p class="text-lg text-gray-300 mb-8 max-w-2xl">{{ profile_data.bio }}</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                       
+                        <a href="{{profile_data.resume}}" type="button"  class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-8 py-4 rounded-full font-semibold btn-glow">
+                            <i class="fas fa-download mr-2"></i>Download Resume
+                        </a>
+                       
+                        <a href="{% url 'contactUs_page' %}" class="border-2 border-indigo-400 text-indigo-400 px-8 py-4 rounded-full font-semibold hover:bg-indigo-400 hover:text-white transition duration-300">
+                            <i class="fas fa-envelope mr-2"></i>Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="fade-in flex justify-center">
+                    <div class="relative">
+                        <div class="w-80 h-80 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 p-2 floating">
+                            <div class="w-full h-full rounded-full bg-gray-800 flex items-center justify-center">
+                                <!-- <i class="fas fa-user text-8xl text-gray-400"></i> -->
+                                 <img src="{{ profile_data.profile_image.url }}" alt="Profile Image" class="w-full h-full object-cover rounded-full">
+                            </div>
+                        </div>
+                        <div class="absolute -top-4 -right-4 w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center">
+                            <i class="fas fa-code text-2xl text-gray-800"></i>
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 w-16 h-16 bg-green-400 rounded-full flex items-center justify-center">
+                            <i class="fas fa-laptop-code text-xl text-gray-800"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
